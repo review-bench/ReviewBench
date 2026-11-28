@@ -1,0 +1,21 @@
+{
+  "name": "aethel",
+  "display_name": "Aethel",
+  "image": "ghcr.io/soham2020sam/aethel-reviewer@sha256:019993637ba395075331cb65667c2dd1e5050979509b1898ce8fe38374a42dac",
+  "image_visibility": "private",
+  "secrets": {
+    "env": [
+      "OPENROUTER_API_KEY",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://openrouter.ai/api/v1",
+  "pr_timeout_seconds": 3600,
+  "contacts": [
+    "soham2020sam"
+  ],
+  "provider": "Aethel",
+  "egress": [
+    "openrouter.ai"
+  ]
+}
