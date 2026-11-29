@@ -1,0 +1,32 @@
+{
+  "name": "openqodex",
+  "display_name": "OpenQodex",
+  "image": "ghcr.io/openqodex/openqodex-reviewbench@sha256:67b88ac820341a53c3fd939f19a36e7fb26f84f83559e2850dc439ec2db8390c",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "reviewer",
+      "value": "model"
+    },
+    {
+      "key": "model",
+      "value": "openai/gpt-6.1-sol"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "OPENROUTER_API_KEY",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://api.plaingateway.com/api/v1",
+  "egress": [
+    "semgrep.dev",
+    "api.osv.dev",
+    "api.plaingateway.com"
+  ],
+  "contacts": [
+    "siddhant-mohan"
+  ],
+  "provider": "OpenQodex"
+}
