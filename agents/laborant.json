@@ -1,0 +1,35 @@
+{
+  "name": "laborant",
+  "display_name": "Laborant",
+  "image": "ghcr.io/labpics-team/laborant-reviewbench@sha256:77ab7c59b1bb212cae4cf0721741e97a0e2cd66962e92b591f81ae842edb194d",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "model",
+      "value": "Frontier"
+    },
+    {
+      "key": "context_window",
+      "value": "200000"
+    },
+    {
+      "key": "max_tokens",
+      "value": "16384"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "RB_MODEL_API_KEY",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://ai.lab.pics/v1",
+  "pr_timeout_seconds": 1800,
+  "contacts": [
+    "lemone112"
+  ],
+  "provider": "Laborant",
+  "egress": [
+    "ai.lab.pics"
+  ]
+}
