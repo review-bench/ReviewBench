@@ -1,9 +1,7 @@
-# The onboarding manifests and their schema decide who may run on the benchmark.
 /agents/  @review-bench/reviewbench-maintainers
 /schema/  @review-bench/reviewbench-maintainers
 /AGENT_CONTRACT.md  @review-bench/reviewbench-maintainers
 /.github/workflows/  @review-bench/reviewbench-maintainers
-# Synced from the maintainers' upstream copy (golden labels, judge code, benchmark docs): the review here is the last check before it is public.
 /golden/  @review-bench/reviewbench-maintainers
 /corpus/  @review-bench/reviewbench-maintainers
 /scripts/  @review-bench/reviewbench-maintainers
