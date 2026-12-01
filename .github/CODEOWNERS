@@ -8,3 +8,6 @@
 /corpus/  @review-bench/reviewbench-maintainers
 /scripts/  @review-bench/reviewbench-maintainers
 /docs/  @review-bench/reviewbench-maintainers
+/tests/  @review-bench/reviewbench-maintainers
+/README.md  @review-bench/reviewbench-maintainers
+/.github/ISSUE_TEMPLATE/  @review-bench/reviewbench-maintainers
