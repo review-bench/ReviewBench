@@ -356,22 +356,22 @@ None of these source types is labeled as an inferred author action
 
 | Source type | Findings | TPs | TP rate | Share of TPs | Share of high+medium TPs |
 |---|---:|---:|---:|---:|---:|
-| `llm_review` | 2946 | 1389 | 47.1% | 54.2% | 48.3% |
-| `ccr` | 1277 | 1130 | 88.5% | 44.1% | 50.3% |
-| `review_comment` | 186 | 38 | 20.4% | 1.5% | 1.1% |
+| `llm_review` | 2946 | 1402 | 47.6% | 54.1% | 48.5% |
+| `ccr` | 1277 | 1140 | 89.3% | 44.0% | 50.2% |
+| `review_comment` | 186 | 41 | 22.0% | 1.6% | 1.0% |
 | `tool` | 140 | 8 | 5.7% | 0.3% | 0.3% |
-| **Total** | **4549** | **2565** | **56.4%** | **100.0%** | **100.0%** |
+| **Total** | **4549** | **2591** | **57.0%** | **100.0%** | **100.0%** |
 
 | Producer | Findings | TPs | TP rate | Share of TPs | Share of high+medium TPs |
 |---|---:|---:|---:|---:|---:|
-| `llm_review:claude-sonnet-4.6` | 1469 | 1204 | 82.0% | 46.9% | 46.5% |
-| `ccr:gpt-5.5[ReasoningEffort=medium]` | 1007 | 902 | 89.6% | 35.2% | 43.6% |
-| `ccr:claude-opus-4.7[ReasoningEffort=medium]` | 270 | 228 | 84.4% | 8.9% | 6.7% |
+| `llm_review:claude-sonnet-4.6` | 1469 | 1216 | 82.8% | 46.9% | 46.7% |
+| `ccr:gpt-5.5[ReasoningEffort=medium]` | 1007 | 911 | 90.5% | 35.2% | 43.5% |
+| `ccr:claude-opus-4.7[ReasoningEffort=medium]` | 270 | 229 | 84.8% | 8.8% | 6.7% |
 | `llm_review:gemini-2.5-pro` | 700 | 149 | 21.3% | 5.8% | 1.4% |
-| `human_review` | 186 | 38 | 20.4% | 1.5% | 1.1% |
-| `llm_review:gpt-4o` | 777 | 36 | 4.6% | 1.4% | 0.4% |
+| `human_review` | 186 | 41 | 22.0% | 1.6% | 1.0% |
+| `llm_review:gpt-4o` | 777 | 37 | 4.8% | 1.4% | 0.4% |
 | `deterministic_tool:semgrep` | 140 | 8 | 5.7% | 0.3% | 0.3% |
-| **Total** | **4549** | **2565** | **56.4%** | **100.0%** | **100.0%** |
+| **Total** | **4549** | **2591** | **57.0%** | **100.0%** | **100.0%** |
 
 Findings without a producer: 0. Findings without a source type: 0.
 

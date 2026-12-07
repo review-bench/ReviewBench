@@ -132,11 +132,11 @@ findings labeled TP.
 
 | Source type | Test set TPs | Test set share | Full set TPs | Full set share |
 |---|---:|---:|---:|---:|
-| LLM review agents (`llm_review`) | 194 | 56.7% | 1,389 | 54.2% |
-| `ccr` | 144 | 42.1% | 1,130 | 44.1% |
-| Human review comments (`review_comment`) | 3 | 0.9% | 38 | 1.5% |
+| LLM review agents (`llm_review`) | 194 | 56.7% | 1,402 | 54.1% |
+| `ccr` | 144 | 42.1% | 1,140 | 44.0% |
+| Human review comments (`review_comment`) | 3 | 0.9% | 41 | 1.6% |
 | Deterministic tools (`tool`) | 1 | 0.3% | 8 | 0.3% |
-| **Total** | **342** | **100%** | **2,565** | **100%** |
+| **Total** | **342** | **100%** | **2,591** | **100%** |
 
 See [Golden Set Composition by Producer](docs/METHODOLOGY.md#55-golden-set-composition-by-producer)
 for per-producer counts, TP rates, and high- and medium-severity shares.
