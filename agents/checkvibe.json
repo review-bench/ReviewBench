@@ -1,0 +1,32 @@
+{
+  "name": "checkvibe",
+  "display_name": "CheckVibe",
+  "image": "ghcr.io/yvesmatteo/rb-reviewer@sha256:420993d92be31ec87ecac4e00888dc05f69a39d88510b2f62020c412a681053a",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "model",
+      "value": "claude-haiku-5-5"
+    },
+    {
+      "key": "effort",
+      "value": "high"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "AWS_ACCESS_KEY_ID",
+      "AWS_SECRET_ACCESS_KEY",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://bedrock-runtime.us-east-1.amazonaws.com",
+  "pr_timeout_seconds": 3600,
+  "contacts": [
+    "yvesmatteo"
+  ],
+  "provider": "CheckVibe",
+  "egress": [
+    "bedrock-runtime.us-east-1.amazonaws.com"
+  ]
+}
