@@ -1,5 +1,11 @@
-# The onboarding manifests and their schema decide who may run on the benchmark.
 /agents/  @review-bench/reviewbench-maintainers
 /schema/  @review-bench/reviewbench-maintainers
 /AGENT_CONTRACT.md  @review-bench/reviewbench-maintainers
 /.github/workflows/  @review-bench/reviewbench-maintainers
+/golden/  @review-bench/reviewbench-maintainers
+/corpus/  @review-bench/reviewbench-maintainers
+/scripts/  @review-bench/reviewbench-maintainers
+/docs/  @review-bench/reviewbench-maintainers
+/tests/  @review-bench/reviewbench-maintainers
+/README.md  @review-bench/reviewbench-maintainers
+/.github/ISSUE_TEMPLATE/  @review-bench/reviewbench-maintainers
