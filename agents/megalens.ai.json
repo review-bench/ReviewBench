@@ -1,0 +1,26 @@
+{
+  "name": "megalens.ai",
+  "display_name": "MegaLens.ai",
+  "image": "ghcr.io/megalens/reviewbench-standard@sha256:b5806b4a1a36123b52184373baa80b3e5799c4a68947e96cf65fa03e4865bdc4",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "tier",
+      "value": "Standard"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "MEGALENS_REVIEWBENCH_TOKEN",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://megalens.ai/api/review-bench",
+  "contacts": [
+    "megalens"
+  ],
+  "provider": "MegaLens.ai",
+  "egress": [
+    "megalens.ai"
+  ]
+}
