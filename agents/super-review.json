@@ -1,0 +1,29 @@
+{
+  "name": "super-review",
+  "display_name": "Super Review",
+  "image": "ghcr.io/tchaton/superreview-reviewbench@sha256:7b5366878335b51ec47367ea7aa582456925bcb181ab20d03bd8ed72dd7ced9a",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "model",
+      "value": "glm-5.3"
+    },
+    {
+      "key": "effort",
+      "value": "low"
+    }
+  ],
+  "model_api_url": "https://logistics-diy-poem-framing.trycloudflare.com/v1",
+  "contacts": [
+    "tchaton"
+  ],
+  "provider": "Super Review",
+  "secrets": {
+    "env": [
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "egress": [
+    "logistics-diy-poem-framing.trycloudflare.com"
+  ]
+}
