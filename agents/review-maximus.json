@@ -1,0 +1,31 @@
+{
+  "name": "review-maximus",
+  "display_name": "Review Maximus",
+  "image": "ghcr.io/judggernaut/reviewbench-maximus-reviewer@sha256:c138576da3fc42ca85bec35b3351893e02c8c9d2d3fd9c023f63d1f8710103b7",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "max_findings",
+      "value": "1000"
+    },
+    {
+      "key": "verify_min_confidence",
+      "value": "0"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "COPILOT_GITHUB_TOKEN",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://api.githubcopilot.com",
+  "pr_timeout_seconds": 3600,
+  "contacts": [
+    "judggernaut"
+  ],
+  "provider": "Review Maximus",
+  "egress": [
+    "api.githubcopilot.com"
+  ]
+}
