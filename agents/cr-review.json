@@ -1,0 +1,30 @@
+{
+  "name": "cr-review",
+  "display_name": "cr-review",
+  "image": "ghcr.io/inderpreetb/cr-reviewbench@sha256:f1e057c2c41b1428632a58f3cbe6e4eac94ae32d4169e70d88e4a359942cb10b",
+  "image_visibility": "public",
+  "configuration": [
+    {
+      "key": "model",
+      "value": "claude-opus-5-5,"
+    },
+    {
+      "key": "second",
+      "value": "claude-sonnet-5-5-high"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "ANTHROPIC_API_KEY"
+    ]
+  },
+  "model_api_url": "https://api.anthropic.com",
+  "pr_timeout_seconds": 3000,
+  "contacts": [
+    "inderpreetb"
+  ],
+  "provider": "cr-review",
+  "egress": [
+    "api.anthropic.com"
+  ]
+}
