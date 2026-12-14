@@ -1,0 +1,35 @@
+{
+  "name": "inkspect",
+  "display_name": "Inkspect",
+  "image": "ghcr.io/inkspect-code-review/inkspect-reviewbench@sha256:9a117da126735c44dfffb37d7ef1d2cf2a9e40f33e785c614426773b0bfd46c8",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "engine",
+      "value": "Hybrid Review Engine"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "OPENAI_API_KEY",
+      "AWS_BEARER_TOKEN_BEDROCK",
+      "COHERE_API_KEY",
+      "REVIEWBENCH_INDEX_URL",
+      "REVIEWBENCH_INDEX_TOKEN",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://bedrock-runtime.eu-west-2.amazonaws.com",
+  "egress": [
+    "api.openai.com",
+    "api.cohere.com",
+    "bedrock-runtime.eu-central-1.amazonaws.com",
+    "reviewbench.inkspect.ai",
+    "bedrock-runtime.eu-west-2.amazonaws.com"
+  ],
+  "pr_timeout_seconds": 1800,
+  "contacts": [
+    "redoh"
+  ],
+  "provider": "Inkspect"
+}
