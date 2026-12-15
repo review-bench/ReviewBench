@@ -20,6 +20,7 @@
     ]
   },
   "model_api_url": "https://api.plaingateway.com/api/v1",
+  "pr_timeout_seconds": 3600,
   "egress": [
     "semgrep.dev",
     "api.osv.dev",
