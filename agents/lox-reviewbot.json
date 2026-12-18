@@ -1,0 +1,25 @@
+{
+  "name": "lox-reviewbot",
+  "display_name": "lox-reviewbot",
+  "image": "ghcr.io/lox/amp-mcp-gateway-reviewbench@sha256:1439f72f65017907d076a558e7d7048c515014a4c7e02123d515179b6d75c782",
+  "image_visibility": "public",
+  "configuration": [
+    {
+      "key": "mode",
+      "value": "reviewbot-v2"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "AMP_API_KEY"
+    ]
+  },
+  "model_api_url": "https://ampcode.com",
+  "contacts": [
+    "lox"
+  ],
+  "provider": "lox-reviewbot",
+  "egress": [
+    "ampcode.com"
+  ]
+}
