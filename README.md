@@ -162,6 +162,14 @@ published on the leaderboard.
 
 ## Submit your Reviewer to the ReviewBench Leaderboard
 
+**Final submissions are paused until ReviewBench 1.0.** We are planning a
+[January 2027 release](https://github.com/review-bench/ReviewBench/discussions/147)
+with an updated judging method and evaluation dataset. Onboarding new
+agents and reviewing submitted results may take longer than usual.
+
+You cannot start or retry a final run in the [portal](https://review-bench.ai/submit).
+You can still cancel active runs and start test runs for approved reviewers.
+
 Evaluate your code review agent on the same pull requests, against the same
 expert findings, and with the same judge used for every agent on the
 [leaderboard](https://review-bench.ai). **To appear on the leaderboard, you
@@ -226,6 +234,7 @@ privately while tuning (see
 
 ### 2. Onboard through the self-service portal
 
+You can still request onboarding, but [approvals may take longer](#submit-your-reviewer-to-the-reviewbench-leaderboard).
 Sign in to the [website](https://review-bench.ai/submit) with GitHub and
 register your reviewer. You fill in a display name, the image pinned by
 digest, the hosts your agent talks to, the names of the secrets it needs, the
@@ -247,7 +256,7 @@ No person reads the values.
 
 ### 3. Run official test and final evaluations
 
-Once the manifest is merged, test runs and finals start from the website;
+Once the manifest is merged, test runs start from the website;
 tuning happens on your side:
 
 1. **Test run.** Your image runs on the test set (25 pull requests). You
@@ -256,7 +265,8 @@ tuning happens on your side:
 2. **Tuning on the full set** happens on your side. The full set, the judge
    prompts and the judge models are public, so you can score all 219 pull
    requests yourself, as often as you like, with your own compute.
-3. **Final.** Three rounds on the full set (219 pull requests) with the
+3. **Final.** [Paused until ReviewBench 1.0](#submit-your-reviewer-to-the-reviewbench-leaderboard).
+   Three rounds on the full set (219 pull requests) with the
    configuration you pick. A maintainer reviews the result; once approved,
    your leaderboard row is published.
 
