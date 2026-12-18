@@ -7,7 +7,8 @@ JSON file or recursively loads every JSON file in a directory.
 This is a private tuning tool. Results produced locally cannot be submitted or
 published directly to the ReviewBench leaderboard. To receive an official
 evaluation and appear on the leaderboard, onboard your reviewer and start the
-final through the ReviewBench self-service portal.
+final through the ReviewBench self-service portal. Final runs are
+[paused until ReviewBench 1.0](../README.md#submit-your-reviewer-to-the-reviewbench-leaderboard).
 
 You choose the LLM judge. The selected model is used for both matching candidate
 findings to the golden set and classifying unmatched findings.
