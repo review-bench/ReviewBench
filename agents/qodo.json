@@ -1,0 +1,26 @@
+{
+  "name": "qodo",
+  "display_name": "Qodo",
+  "image": "ghcr.io/codium-ai/qodo-reviewbench-thin@sha256:efa53f0058aec4f10a53d06b7be3f64a6d65663d881da47b8df07baee10c2d5b",
+  "image_visibility": "public",
+  "configuration": [
+    {
+      "key": "mode",
+      "value": "report-everything"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "QODO_REVIEW_TOKEN"
+    ]
+  },
+  "model_api_url": "https://qodo-merge-reviewbench.dogfooding-2.st.qodo.ai/v1",
+  "pr_timeout_seconds": 3600,
+  "contacts": [
+    "uzismadja"
+  ],
+  "provider": "Qodo",
+  "egress": [
+    "qodo-merge-reviewbench.dogfooding-2.st.qodo.ai"
+  ]
+}
