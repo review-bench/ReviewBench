@@ -1,0 +1,30 @@
+{
+  "name": "super-review",
+  "display_name": "super-review",
+  "image": "ghcr.io/tchaton/superreview-reviewbench@sha256:a7a311102e178fd8718b51316a8ba4c9ee48220d478aee25ac9d87a296ec888d",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "model",
+      "value": "glm-5.3"
+    },
+    {
+      "key": "effort",
+      "value": "high"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "OPENAI_API_KEY",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://glm53.super-review.dev/v1",
+  "contacts": [
+    "tchaton"
+  ],
+  "provider": "super-review",
+  "egress": [
+    "glm53.super-review.dev"
+  ]
+}
