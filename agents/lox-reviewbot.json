@@ -1,6 +1,6 @@
 {
   "name": "lox-reviewbot",
-  "display_name": "lox-reviewbot",
+  "display_name": "Quince",
   "image": "ghcr.io/lox/amp-mcp-gateway-reviewbench@sha256:1439f72f65017907d076a558e7d7048c515014a4c7e02123d515179b6d75c782",
   "image_visibility": "public",
   "configuration": [
@@ -18,7 +18,7 @@
   "contacts": [
     "lox"
   ],
-  "provider": "lox-reviewbot",
+  "provider": "Lachlan Donald",
   "egress": [
     "ampcode.com"
   ]
