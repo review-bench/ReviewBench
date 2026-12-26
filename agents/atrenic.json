@@ -1,0 +1,35 @@
+{
+  "name": "atrenic",
+  "display_name": "Atrenic",
+  "image": "ghcr.io/atrenic/atrenic-review@sha256:053adcb70910b92b356535a4b495628ea5af254e9a233d32f91348dd228a3cb7",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "mode",
+      "value": "frontier"
+    },
+    {
+      "key": "effort",
+      "value": "high"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "OPENAI_API_KEY",
+      "GEMINI_API_KEY",
+      "ANTHROPIC_API_KEY",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://api.openai.com/v1",
+  "egress": [
+    "generativelanguage.googleapis.com",
+    "api.anthropic.com",
+    "api.openai.com"
+  ],
+  "pr_timeout_seconds": 3600,
+  "contacts": [
+    "atrenic-eng"
+  ],
+  "provider": "Atrenic"
+}
