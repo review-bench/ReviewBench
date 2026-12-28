@@ -1,0 +1,30 @@
+{
+  "name": "jstillwa",
+  "display_name": "John Stillwagen",
+  "image": "ghcr.io/jstillwa/review-swarm@sha256:29482e07f5dd6ceb186f14824074511c09cfce2387d6a77be65768342f1a384a",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "mode",
+      "value": "standard"
+    },
+    {
+      "key": "swarm",
+      "value": "v1"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "BIFROST_API_KEY",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://bifrost.eu1.netbird.services/openai/v1",
+  "contacts": [
+    "jstillwa"
+  ],
+  "provider": "John Stillwagen",
+  "egress": [
+    "bifrost.eu1.netbird.services"
+  ]
+}
