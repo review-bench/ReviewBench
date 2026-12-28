@@ -1,0 +1,32 @@
+{
+  "name": "codecrow-ai",
+  "display_name": "CodeCrow AI",
+  "image": "ghcr.io/rostilos/codecrow-reviewbench@sha256:081546ad905d3e4460bb4a06f0ec7af76065c67eac2e80ae370339d34d7689c4",
+  "image_visibility": "private",
+  "configuration": [
+    {
+      "key": "model",
+      "value": "muse-glimmer-1.5-30b-nvfp4"
+    },
+    {
+      "key": "effort",
+      "value": "xhigh"
+    }
+  ],
+  "secrets": {
+    "env": [
+      "OPENAI_API_KEY",
+      "GHCR_PULL_TOKEN"
+    ]
+  },
+  "model_api_url": "https://muse-proxy.rostilos.space/v1",
+  "egress": [
+    "cloudflare-dns.com",
+    "muse-proxy.rostilos.space"
+  ],
+  "pr_timeout_seconds": 3600,
+  "contacts": [
+    "rostilos"
+  ],
+  "provider": "CodeCrow AI"
+}
